@@ -7,7 +7,7 @@ Jadwal & Aktivitas Akademik (Detektor Bentrok & skor beban)
 
 2. Lingkungan Pengujian
    - bahasa pemograman = c
-   - editor = visual studio cocde
+   - editor = visual studio code
    - sistem operasi = windows
    - media eksekusi = terminal
   
