@@ -1,2 +1,86 @@
-# jadwal-aktivitas-akademik
-program c yang dirancang untuk mengelola jadwal akademik,mendeteksi bentrok perkuliahan,dan mengitung skor beban akademik mahasiswa
+# JADWAL & AKTIVITAS AKADEMIK
+## Detektor Bentrok Jadwal dan Skor Beban Akademik
+
+### Identitas Mahasiswa
+- **Nama:** Radena Faustine Azzuhrah Jusin
+- **Kelas:** MKB 1B
+- **Mata Kuliah:** Algoritma dan Pemrograman C
+
+### 1. Deskripsi Proyek
+Jadwal & Aktivitas Akademik adalah program sederhana berbasis terminal yang dibuat menggunakan bahasa pemrograman C.
+Program ini dibuat untuk membantu mahasiswa mengatur jadwal perkuliahan, memeriksa kemungkinan jadwal yang bertabrakan, dan mengetahui jumlah beban SKS dalam satu hari.
+
+Data jadwal dimasukkan langsung oleh pengguna dan disimpan sementara selama program dijalankan.
+
+### 2. Fitur Program
+Program memiliki beberapa fitur utama, yaitu:
+1. Menambahkan jadwal mata kuliah.
+2. Menampilkan daftar jadwal perkuliahan.
+3. Mendeteksi jadwal mata kuliah yang bentrok.
+4. Menghitung beban SKS setiap hari.
+5. Mengurutkan jadwal berdasarkan hari dan waktu mulai.
+6. Mencari mata kuliah berdasarkan kode.
+7. Memeriksa masukan dan pilihan menu yang tidak sesuai.
+
+### 3. Konsep Pemrograman yang Digunakan
+
+| Konsep | Penerapan |
+|---|---|
+| Struct | Menyimpan data mata kuliah dan jadwal |
+| Array | Menampung kumpulan data jadwal |
+| Function | Membagi program menjadi beberapa fungsi |
+| Percabangan | Mengatur pilihan menu dan kondisi program |
+| Perulangan | Mengulang menu dan memproses data |
+| Bubble Sort | Mengurutkan jadwal berdasarkan hari dan jam mulai |
+| Linear Search | Mencari jadwal berdasarkan kode mata kuliah |
+
+### 4. Lingkungan Pengembangan
+
+- **Bahasa pemrograman:** C
+- **Editor:** Sublime Text
+- **Compiler:** GCC
+- **Sistem operasi:** Windows
+- **Media eksekusi:** Terminal / Command Prompt
+
+### 5. Cara Kompilasi dan Menjalankan Program
+
+Pastikan GCC sudah terpasang pada komputer.
+
+Kompilasi program menggunakan perintah:
+
+```bash
+gcc main.c -o jadwal.exe
+```
+
+Jalankan program pada Windows melalui Command Prompt:
+
+```bash
+jadwal.exe
+```
+
+### 6. Dokumentasi Proyek
+
+Dokumen pendukung pengerjaan proyek tersedia pada folder `docs`:
+
+- [Usulan Masalah](docs/usulan-masalah.md)
+- [Rancangan Sistem](docs/rancangan.md)
+- [Laporan Akhir](docs/laporan.md)
+- [Dokumentasi Pengujian](docs/pengujian.md)
+- [Catatan Proses Pengerjaan](docs/catatan-proses.md)
+- [Penggunaan AI](docs/penggunaan-ai.md)
+
+### 7. Video Presentasi
+Video presentasi proyek belum tersedia dan akan ditambahkan setelah proses perekaman selesai.
+Tautan video: *Akan diperbarui setelah video selesai dibuat.*
+
+### 8. Keterbatasan Program
+
+1. Program hanya dapat dijalankan melalui terminal.
+2. Data jadwal belum disimpan secara permanen.
+3. Program belum menggunakan database.
+4. Program belum memiliki tampilan grafis (GUI).
+5. Pengelolaan data difokuskan pada jadwal perkuliahan dan beban SKS.
+
+### 9. Sumber Pembelajaran
+
+Materi perkuliahan Algoritma dan Pemrograman C, dokumentasi bahasa pemrograman C, serta bantuan AI yang penggunaannya dijelaskan pada dokumen `docs/penggunaan-ai.md`.
