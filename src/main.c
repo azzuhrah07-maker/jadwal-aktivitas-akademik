@@ -19,20 +19,20 @@ typedef struct {
 
 const char *NAMA_HARI[] = {"", "Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"};
 
-//buang sisa karakter buffer//
+
     void bersihkanBuffer(void) {
     int c;
     while ((c = getchar()) != '\n' && c != EOF) {
     }
 }
 
-/* Baca satu bilangan bulat antara [min, max]; ulangi jika input salah. */
+
 int bacaInt(const char *prompt, int min, int max) {
     int nilai, hasil;
     while (1) {
         printf("%s", prompt);
         hasil = scanf("%d", &nilai);
-        if (hasil == EOF) {         /* input ditutup (mis. Ctrl+Z), hentikan program */
+        if (hasil == EOF) {        
             printf("\nInput berakhir.\n");
             exit(0);
         }
@@ -45,8 +45,6 @@ int bacaInt(const char *prompt, int min, int max) {
     }
 }
 
-/* Cari jadwal bentrok.
- * Mengembalikan indeks jadwal yang bentrok, atau -1 jika aman. */
 int cekBentrok(Jadwal daftar[], int jumlah, int hari, int mulaiBaru, int selesaiBaru) {
     for (int i = 0; i < jumlah; i++) {
         if (daftar[i].hari == hari &&
@@ -80,12 +78,12 @@ void tambahJadwal(Jadwal daftar[], int *jumlah) {
     scanf("%49s", baru.nama);  
     bersihkanBuffer();
 
-    // Konversi jam & menit ke menit sejak 00:00 //
+
     jam   = bacaInt("Jam mulai (0-23): ", 0, 23);
     menit = bacaInt("Menit mulai (0-59): ", 0, 59);
     baru.mulaiMenit = jam * 60 + menit;
 
-    /* Waktu selesai harus lebih besar dari waktu mulai */
+    
     do {
         jam   = bacaInt("Jam selesai (0-23): ", 0, 23);
         menit = bacaInt("Menit selesai (0-59): ", 0, 59);
@@ -98,7 +96,7 @@ void tambahJadwal(Jadwal daftar[], int *jumlah) {
 
     baru.sks = bacaInt("SKS (1-6): ", 1, MAX_SKS);
 
-    // Cek bentrok; kalo ada, tanya pengguna mau tetap simpan atau batal //
+    
     idx = cekBentrok(daftar, *jumlah, baru.hari, baru.mulaiMenit, baru.selesaiMenit);
     if (idx != -1) {
         printf("\n[PERINGATAN] Bentrok dengan %s \"%s\" (%s %02d:%02d-%02d:%02d)\n",
@@ -134,7 +132,7 @@ void lihatJadwal(Jadwal daftar[], int jumlah) {
 
     printf("%-3s %-9s %-25s %-7s %-13s %s\n", "No", "Kode", "Mata Kuliah", "Hari", "Mulai - Akhir", "SKS");
     for (int i = 0; i < jumlah; i++) {
-        // Konversi balik menit -> HH:MM //
+        
         printf("%-3d %-9s %-25s %-7s %02d:%02d - %02d:%02d %d\n",
                i + 1, daftar[i].kode, daftar[i].nama, NAMA_HARI[daftar[i].hari],
                daftar[i].mulaiMenit / 60, daftar[i].mulaiMenit % 60,
@@ -168,7 +166,7 @@ void analisisBebanAkademik(Jadwal daftar[], int jumlah) {
         }
 
     }
-    /*bubble shorting*/
+    
     void urutkanJadwal(Jadwal daftar[], int jumlah) {
         Jadwal sementara;
         for (int i = 0; i < jumlah - 1; i++) {
@@ -197,7 +195,6 @@ void cariJadwal(Jadwal daftar[], int jumlah) {
     printf("masukan kode mata kuliah: ");
     scanf("%19s", kodecari);
     
-    /*kode linear search*/
 
     for (int i = 0; i < jumlah; i++) {
         if (strcmp(daftar[i].kode, kodecari) == 0) {
