@@ -12,7 +12,7 @@ tidak menyadari adanya jadwal yang bentrok.
 
 **Bukti empathize:**  
 Dokumentasi Survei
-Survei dilakukan menggunakan Google Form dengan judul "Survei Perubahan Jadwal Perkuliahan dan Aktivitas Akademik Mahasiswa".
+Survei dilakukan menggunakan Google sheets dengan judul "Survei Perubahan Jadwal Perkuliahan dan Aktivitas Akademik Mahasiswa".
 - Tautan survei: [https://forms.gle/pGkHRMfzwsNpeY3QA](https://docs.google.com/spreadsheets/d/1GBTea_lAQxRy85-iCu9DMiq13duLw2w_YPsMFQnUSG4/edit?usp=sharing)
 - Jumlah responden: 13 mahasiswa
 - Tanggal pengumpulan: 9 Desember 2026
