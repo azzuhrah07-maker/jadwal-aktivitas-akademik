@@ -43,20 +43,28 @@ Program memiliki beberapa fitur utama, yaitu:
 - **Sistem operasi:** Windows
 - **Media eksekusi:** Terminal / Command Prompt
 
-### 5. Cara Kompilasi dan Menjalankan Program
+### 5. Cara Kompilasi dan Menjalankan Program### Cara Menjalankan Program
 
-Pastikan GCC sudah terpasang pada komputer.
-
-Kompilasi program menggunakan perintah:
-
+-Menjalankan program utama (`main.c`)**
+Kompilasi menggunakan GCC:
 ```bash
-gcc main.c -o jadwal.exe
+gcc src/main.c -o jadwal.exe
 ```
 
-Jalankan program pada Windows melalui Command Prompt:
-
+Jalankan program melalui Command Prompt:
 ```bash
 jadwal.exe
+```
+
+-Menjalankan program demonstrasi (`main_demo.c`)**
+Kompilasi menggunakan GCC:
+```bash
+gcc src/main_demo.c -o demo.exe
+```
+
+Jalankan program melalui Command Prompt:
+```bash
+demo.exe
 ```
 
 ### 6. Dokumentasi Proyek
