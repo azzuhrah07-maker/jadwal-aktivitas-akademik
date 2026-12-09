@@ -5,7 +5,7 @@
 
 Saya menggunakan AI sebagai alat bantu selama proses pengerjaan tugas akhir mata kuliah Algoritma dan Pemrograman C. AI digunakan untuk membantu memahami materi, memberikan arahan dalam menyusun program, menjelaskan logika algoritma, serta membantu mengidentifikasi kesalahan pada kode.
 
-Proses penulisan dan penyusunan kode program dilakukan sendiri oleh saya menggunakan Visual Studio Code. Setiap arahan atau saran dari AI saya pelajari terlebih dahulu, kemudian saya terapkan secara manual dan melakukan pengujian untuk memastikan program berjalan sesuai kebutuhan.
+Proses penulisan dan penyusunan kode program dilakukan sendiri oleh saya menggunakan sublime text. Setiap arahan atau saran dari AI saya pelajari terlebih dahulu, kemudian saya terapkan secara manual dan melakukan pengujian untuk memastikan program berjalan sesuai kebutuhan.
 
 ### 2. Catatan Interaksi AI
 
@@ -39,7 +39,7 @@ AI memberikan penjelasan mengenai proses membandingkan dan menukar data jadwal p
 
 **Keputusan saya:**
 
-Saya mempelajari penjelasan tersebut dan mengetikkan kode secara mandiri di Visual Studio Code. Bagian yang belum saya pahami saya tanyakan kembali agar dapat diperbaiki sesuai fungsi yang dibutuhkan.
+Saya mempelajari penjelasan tersebut dan mengetikkan kode secara mandiri di sublime text. Bagian yang belum saya pahami saya tanyakan kembali agar dapat diperbaiki sesuai fungsi yang dibutuhkan.
 
 **Cara pemeriksaan:**
 
