@@ -11,8 +11,11 @@ tidak menyadari adanya jadwal yang bentrok.
 **Calon pengguna:** Mahasiswa yang perlu mengatur dan memeriksa jadwal perkuliahan.
 
 **Bukti empathize:**  
-[ISI DENGAN HASIL PENGAMATAN, PENGALAMAN, ATAU RINGKASAN PERCAKAPAN/SURVEI CALON PENGGUNA.]
-(melakukan survei dulu)
+Dokumentasi Survei
+Survei dilakukan menggunakan Google Form dengan judul "Survei Perubahan Jadwal Perkuliahan dan Aktivitas Akademik Mahasiswa".
+- Tautan survei: https://forms.gle/pGkHRMfzwsNpeY3QA
+- Jumlah responden: 10 mahasiswa
+- Tanggal pengumpulan: 9 Desember 2026
 
 ### 2. Solusi dan Batasan Program
 Program Jadwal & Aktivitas Akademik dibuat menggunakan bahasa C dan dijalankan melalui terminal. Program membantu pengguna untuk:
