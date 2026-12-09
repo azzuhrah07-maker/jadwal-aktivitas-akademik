@@ -1,62 +1,43 @@
-# USULAN MASALAH
-## JADWAL DAN AKTIVITAS BENTROK
-### DEKTEKTOR BENTROK DAN SKOR BEBAN
+# Usulan Masalah
 
-### 1.LATAR BELAKANG
-mahasiswa seringkali mengalami waktu yang bertabrakan,sehingga membuat mereka seringkali 
-merasa kesulitan dalam mengelola jadwal akademik,terutama ketika terdapat beberapa mata kuliah diwaktu yang bersamaan.
+## Judul
+**Jadwal & Aktivitas Akademik (Detektor Bentrok & Skor Beban)**
 
-salah satu permasalahan yang dapat terjadi adalah jadwal perkuliahan yang 
-bertabrakan serta sulitnya mengetahui beban akademik harian
+## Masalah dan Pengguna
 
-### 2.KONTEKS DAN CALON PENGGUNA
- program ini ditunjukan untuk mahasiswa yang membutuhkan bantuan dalam mengelola
- jadwal perkuliahan.
- 
- ### 3.MASALAH DAN KONDISI SAAT INI
-  pengelolaan jadwal secara manual dapat menyulitkan mahasisw dalam memeriksa kesesuaian waktu perkuliahan,
-  mencari mata kuliah dan mengetahui beban akademik setiap hari
+Mahasiswa perlu mengelola jadwal perkuliahan yang dapat berubah sewaktu-waktu. Informasi perubahan jadwal dapat diterima melalui beberapa sumber, seperti grup WhatsApp atau ketua kelas/PJ. Kondisi ini dapat membuat mahasiswa terlambat mengetahui perubahan, kesulitan memastikan jadwal terbaru, atau mengalami bentrok dengan kegiatan akademik lainnya.
 
- ### 4.BUKTI EMPATHIZE
- untuk megetahui permasalahan yang terjadi pada mahasiswa, saya membuat survei sederhana melalui google form.
-[ https://forms.gle/pGkHRMfzwsNpeY3QA
-](https://docs.google.com/spreadsheets/d/1GBTea_lAQxRy85-iCu9DMiq13duLw2w_YPsMFQnUSG4/edit?usp=sharing) 
-Total responden: 13 mahasiswa.
+Calon pengguna program ini adalah mahasiswa yang perlu mencatat dan memeriksa jadwal perkuliahan serta melihat ringkasan beban SKS setiap hari.
 
-7 dari 13 responden (53,8%) sering atau sangat sering mengalami perubahan jadwal mendadak.
-7 dari 13 responden (53,8%) pernah terlambat karena tidak mengetahui perubahan jadwal.
-Sumber informasi perubahan jadwal: grup WhatsApp 8 responden, ketua kelas/PJ 4 responden, dan jawaban lain 1 responden.
-Kendala utama: informasi perubahan terlambat diterima 6 responden, jadwal bertabrakan dengan aktivitas lain 5 responden, tidak mengetahui jadwal terbaru 1 responden, dan informasi tersebar di banyak grup/media 1 responden.
-6 dari 13 responden (46,2%) mengalami bentrok jadwal secara sering atau kadang-kadang.
-Penilaian terhadap aplikasi: 5 sangat membantu, 5 membantu, dan 3 cukup membantu. Seluruh responden menilai aplikasi setidaknya cukup membantu.
-Fitur yang dibutuhkan: 8 responden menginginkan seluruh fitur, 3 responden memilih deteksi bentrok, dan 2 responden memilih pengelolaan jadwal.
+## Bukti Empathize
+Untuk memahami kebutuhan calon pengguna, dilakukan survei terhadap 13 mahasiswa. Hasil survei menunjukkan:
+link hasil survei: https://docs.google.com/spreadsheets/d/1GBTea_lAQxRy85-iCu9DMiq13duLw2w_YPsMFQnUSG4/edit?usp=sharing
 
- ### 5.SOLUSI YANG DITAWARKAN
- memabngun program berbasis terminal yang menggunakan bahasa c yang memiliki kemampuan:
-   -menambahkan jadwal akademik.
-   -menampilkan seluruh jadwal.
-   -mendeteksi jadwal yang bertabrakan.
-   -menghitung skor beban akademik harian.
-   -mengurutkan jadwal.
-   -mencari mata kuliah berdasarkan kode.
+- 7 dari 13 responden (53,8%) menyatakan sering atau sangat sering mengalami perubahan jadwal perkuliahan secara mendadak.
+- 7 dari 13 responden (53,8%) pernah terlambat masuk kelas karena tidak mengetahui adanya perubahan jadwal.
+- 6 dari 13 responden (46,2%) menyatakan pernah mengalami bentrok jadwal dengan kegiatan akademik secara sering atau kadang-kadang.
+- Sumber informasi perubahan jadwal yang paling banyak disebut adalah grup WhatsApp (8 responden), disusul ketua kelas/PJ (4 responden).
+- Kendala yang paling banyak dipilih adalah informasi perubahan jadwal terlambat diterima (6 responden), diikuti jadwal bertabrakan dengan aktivitas lain (5 responden).
+- Seluruh responden (13 dari 13) menilai aplikasi sederhana untuk mencatat jadwal, mendeteksi bentrok, dan menghitung beban SKS setidaknya cukup membantu.
 
-  ### 6.MANFAAT
-  membantu mahasiswa mengetahui jadwal yang bertabrakan, memantau beban akademik harian,
-  dan menentukan informasi mata kuliah dengan mudah.
+Hasil survei tersebut menjadi dasar awal untuk memahami permasalahan mahasiswa dan menentukan kebutuhan fitur pada program yang dikembangkan.
 
-  ### 7.BATASAN
-  -program berjalan melalui terminal.
-  -menggunakan bahasa pemrograman c.
-  -data disimpan melalui array of struct.
-  -kapasitas minimal 20 jadwal.
-  -tidak menggunakan database.
-  -tidak menggunakan GUI atau koneksi internet.
+## Solusi yang Diusulkan
+Dibuat program berbasis terminal menggunakan bahasa C untuk membantu mahasiswa:
+1. Menambahkan dan menyimpan data jadwal mata kuliah.
+2. Menampilkan daftar jadwal yang telah dimasukkan.
+3. Memeriksa kemungkinan bentrok waktu ketika jadwal baru ditambahkan.
+4. Menghitung total SKS dan mengelompokkan beban akademik setiap hari.
+5. Mengurutkan jadwal berdasarkan hari dan waktu mulai.
+6. Mencari jadwal berdasarkan kode mata kuliah.
 
-  ### 8.RENCANA PENGELOLAAN DATA
-  - Struktur data: struct jadwal
-  - penyimpanan: array of struct.
-  - sorting: bbble sor berdasarkan hari dan jam mulai
-  - searching: linear search berdasarkan kode mata kuliah
-  - pengolahan: deteksi bentrok jadwal dan perhitungan nilai sks
+## Batasan
+Program berjalan secara lokal melalui terminal. Program tidak mengambil informasi perubahan jadwal secara otomatis dari kampus, tidak terhubung ke internet atau basis data, dan data yang dimasukkan tidak disimpan permanen setelah program ditutup. Pemeriksaan bentrok dilakukan terhadap jadwal yang sudah ada ketika pengguna menambahkan jadwal baru.
 
-  
+## Rencana Data dan Algoritma
+Data disimpan dalam array berisi struct `Jadwal` dengan atribut kode mata kuliah, nama mata kuliah, hari, waktu mulai, waktu selesai, dan jumlah SKS. Kapasitas penyimpanan adalah 50 jadwal.
+
+Algoritma yang digunakan:
+- **Sorting:** Bubble Sort untuk mengurutkan jadwal berdasarkan hari, kemudian waktu mulai.
+- **Searching:** Linear Search untuk mencari jadwal berdasarkan kode mata kuliah.
+- **Pemeriksaan bentrok:** Membandingkan hari dan rentang waktu jadwal baru dengan jadwal yang sudah tersimpan.
