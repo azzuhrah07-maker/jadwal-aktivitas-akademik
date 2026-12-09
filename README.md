@@ -3,6 +3,7 @@
 
 ### Identitas Mahasiswa
 - **Nama:** Radena Faustine Azzuhrah Jusin
+- **NIM:** 2600712
 - **Kelas:** MKB 1B
 - **Mata Kuliah:** Algoritma dan Pemrograman C
 
