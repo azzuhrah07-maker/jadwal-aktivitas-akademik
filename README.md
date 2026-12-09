@@ -43,7 +43,7 @@ Program memiliki beberapa fitur utama, yaitu:
 - **Sistem operasi:** Windows
 - **Media eksekusi:** Terminal / Command Prompt
 
-### 5. Cara Kompilasi dan Menjalankan Program### Cara Menjalankan Program
+### 5. Cara Kompilasi dan Menjalankan Program
 
 1. Menjalankan program utama (`main.c`)**
 Kompilasi menggunakan GCC:
@@ -81,7 +81,7 @@ Dokumen pendukung pengerjaan proyek tersedia pada folder `docs`:
 ### 7. Video Presentasi
 Video presentasi tugas akhir dapat dilihat melalui tautan berikut:
 
-(https://www.instagram.com/reel/Dgu4R5xJnTS/?gwpx=cHp4dGF2aGtjOXJs)
+[video demonstrasi di ig](https://www.instagram.com/reel/Dgu4R5xJnTS/?gwpx=cHp4dGF2aGtjOXJs)
 
 **Catatan penggunaan aplikasi:**
 Dalam proses pengembangan, saya menggunakan Sublime Text sebagai salah satu editor kode. Namun, pada saat demonstrasi dan perekaman video presentasi, saya menggunakan Visual Studio Code (VS Code) untuk menjalankan program karena mengalami kendala pada fitur Build/Run di Sublime Text.
