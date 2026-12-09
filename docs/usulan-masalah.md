@@ -19,20 +19,17 @@ bertabrakan serta sulitnya mengetahui beban akademik harian
 
  ### 4.BUKTI EMPATHIZE
  untuk megetahui permasalahan yang terjadi pada mahasiswa, saya membuat survei sederhana melalui google form.
- https://forms.gle/pGkHRMfzwsNpeY3QA
- 
- yang diisi oleh 10 orang mahasiswa, survei ini memilki jawaban respond yang berbeda-beda.
- Berdasarkan hasil survei, sebanyak 6 responden (60%) menyatakan sering mengalami perubahan jadwal perkuliahan secara mendadak, 3 responden (30%) menjawab kadang-kadang, dan 1 responden (10%) menjawab jarang.
+[ https://forms.gle/pGkHRMfzwsNpeY3QA
+](https://docs.google.com/spreadsheets/d/1GBTea_lAQxRy85-iCu9DMiq13duLw2w_YPsMFQnUSG4/edit?usp=sharing) 
+Total responden: 13 mahasiswa.
 
-Selain itu, sebanyak 7 responden (70%) mengaku pernah terlambat masuk kelas karena tidak mengetahui adanya perubahan jadwal perkuliahan. Kendala yang paling banyak dialami adalah informasi perubahan jadwal terlambat diterima dan jadwal kuliah bertabrakan dengan aktivitas lain, masing-masing dipilih oleh 4 responden (40%).
-
-Hasil survei juga menunjukkan bahwa seluruh responden menilai aplikasi sederhana untuk mencatat jadwal kuliah, mendeteksi bentrok jadwal, dan menghitung beban SKS dapat membantu mahasiswa. Sebanyak 6 responden (60%) bahkan memilih seluruh fitur tersebut sebagai kebutuhan mereka.
-
-Dari hasil tersebut, saya menyimpulkan bahwa mahasiswa membutuhkan pengelolaan jadwal yang lebih terstruktur agar dapat mengetahui jadwal perkuliahan, mengidentifikasi kemungkinan bentrok, dan memahami beban SKS setiap harinya.
-
-Berdasarkan permasalahan tersebut, saya mengembangkan program Jadwal & Aktivitas Akademik (Detektor Bentrok & Skor Beban) berbasis bahasa C sebagai solusi sederhana untuk membantu mahasiswa mengelola jadwal dan menganalisis beban akademik.
-
-Catatan: Survei ini merupakan survei awal dengan jumlah responden terbatas, sehingga hasilnya digunakan sebagai gambaran pengalaman responden dan bukan representasi seluruh mahasiswa.
+7 dari 13 responden (53,8%) sering atau sangat sering mengalami perubahan jadwal mendadak.
+7 dari 13 responden (53,8%) pernah terlambat karena tidak mengetahui perubahan jadwal.
+Sumber informasi perubahan jadwal: grup WhatsApp 8 responden, ketua kelas/PJ 4 responden, dan jawaban lain 1 responden.
+Kendala utama: informasi perubahan terlambat diterima 6 responden, jadwal bertabrakan dengan aktivitas lain 5 responden, tidak mengetahui jadwal terbaru 1 responden, dan informasi tersebar di banyak grup/media 1 responden.
+6 dari 13 responden (46,2%) mengalami bentrok jadwal secara sering atau kadang-kadang.
+Penilaian terhadap aplikasi: 5 sangat membantu, 5 membantu, dan 3 cukup membantu. Seluruh responden menilai aplikasi setidaknya cukup membantu.
+Fitur yang dibutuhkan: 8 responden menginginkan seluruh fitur, 3 responden memilih deteksi bentrok, dan 2 responden memilih pengelolaan jadwal.
 
  ### 5.SOLUSI YANG DITAWARKAN
  memabngun program berbasis terminal yang menggunakan bahasa c yang memiliki kemampuan:
