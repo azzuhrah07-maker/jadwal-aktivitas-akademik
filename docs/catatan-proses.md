@@ -22,7 +22,7 @@ Mengatur posisi fungsi, penggunaan parameter, dan logika algoritma agar program 
 Mengembangkan program secara bertahap dan melakukan kompilasi serta pemeriksaan setelah perubahan kode.
 
 ### Catatan 3 – Pengujian dan Dokumentasi
-**tanggal kegiatan:** 7 desember 2026 
+**tanggal kegiatan:** 7-9 desember 2026 
 **Tahap:** Pengujian dan penyusunan laporan
 **Kegiatan:**
 Menguji fitur tambah jadwal, tampilan daftar, deteksi bentrok, analisis beban SKS, pengurutan, pencarian, dan validasi menu.
