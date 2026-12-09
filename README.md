@@ -45,18 +45,18 @@ Program memiliki beberapa fitur utama, yaitu:
 
 ### 5. Cara Kompilasi dan Menjalankan Program### Cara Menjalankan Program
 
--Menjalankan program utama (`main.c`)**
+1. Menjalankan program utama (`main.c`)**
 Kompilasi menggunakan GCC:
 ```bash
 gcc src/main.c -o jadwal.exe
 ```
 
-Jalankan program melalui Command Prompt:
+2. Jalankan program melalui Command Prompt:
 ```bash
 jadwal.exe
 ```
 
--Menjalankan program demonstrasi (`main_demo.c`)**
+3. Menjalankan program demonstrasi (`main_demo.c`)**
 Kompilasi menggunakan GCC:
 ```bash
 gcc src/main_demo.c -o demo.exe
