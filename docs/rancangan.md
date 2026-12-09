@@ -23,7 +23,7 @@ SKS               int                 jumlah SKS
 ##contoh struktur:
 
 struct Jadwal] {
-    char kode[20];
+    char kode[10];
     char nama{50};
     int hari;
     int JamMulai;
@@ -41,7 +41,7 @@ pukul 08.00 disimpan sebagai 480 dan pukul 10.00 sebagai 600.
 3. RANCANGAN PENYIMPANAN DATA
 Penyimpanan data menggunakan array of struct dengan kapasitas maksimal 20 jadwal.
 
-struct Jadwal Data[20];
+struct Jadwal Data[50];
 int JumlahData = 0;
 
 variabel JumlahData digunakan untuk menghitung jumlah jadwal yang telah di masukan.
