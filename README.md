@@ -70,8 +70,14 @@ Dokumen pendukung pengerjaan proyek tersedia pada folder `docs`:
 - [Penggunaan AI](docs/penggunaan-ai.md)
 
 ### 7. Video Presentasi
-Video presentasi proyek belum tersedia dan akan ditambahkan setelah proses perekaman selesai.
-Tautan video: *Akan diperbarui setelah video selesai dibuat.*
+Video presentasi tugas akhir dapat dilihat melalui tautan berikut:
+
+(https://www.instagram.com/reel/Dgu4R5xJnTS/?gwpx=cHp4dGF2aGtjOXJs)
+
+**Catatan penggunaan aplikasi:**
+Dalam proses pengembangan, saya menggunakan Sublime Text sebagai salah satu editor kode. Namun, pada saat demonstrasi dan perekaman video presentasi, saya menggunakan Visual Studio Code (VS Code) untuk menjalankan program karena mengalami kendala pada fitur Build/Run di Sublime Text.
+
+Penggunaan VS Code hanya sebagai alternatif untuk menjalankan dan mendemonstrasikan program. Program tetap dibuat menggunakan bahasa pemrograman C sesuai dengan rancangan proyek.
 
 ### 8. Keterbatasan Program
 
